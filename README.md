@@ -532,16 +532,6 @@ This project is open source and available under the **MIT License**. See LICENSE
 
 ---
 
-## 🌟 Support & Contact
-
-Need help? Get in touch:
-- 💬 **GitHub Issues** - Report bugs and request features
-- 📧 **Email** - contact@example.com
-- 📞 **Phone** - +91 9XXX XXXXXX
-- 🌐 **Website** - https://github.com/hiteshdhr
-
----
-
 ## 📊 Monitoring Best Practices
 
 1. **Regular Calibration** - Calibrate sensors monthly for accuracy
