@@ -560,3 +560,13 @@ This project is open source and available under the **MIT License**. See LICENSE
 ---
 
 **Transform your production environment with real-time visibility, actionable insights, and powerful user management! 🏭📊👤**
+
+
+---
+
+## Author
+
+**Abdalla Aboaziz**
+
+- GitHub: [github.com/Abdalla-Aboaziz]([https://github.com/Longway-Harry](https://github.com/Longway-Harry))
+- 📧 pnu4764@gmail.com
